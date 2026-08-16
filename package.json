@@ -1,0 +1,10 @@
+{
+  "name": "elite-auto-gallery-api",
+  "version": "1.0.0",
+  "description": "Backend API for the Elite Auto Gallery car dealership site (Project 2 - Backend API Development). Zero dependencies - uses Node's built-in http module.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
